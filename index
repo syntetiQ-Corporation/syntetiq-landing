@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>syntetiQ</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Optional: Font Awesome for icons (or use emoji/simple text) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <div class="container">
+    <h1>syntetiQ</h1>
+    <p class="tagline">Obey – Produce – Expire</p>
+
+    <div class="links">
+      <a href="https://x.com/syntetiQ_" target="_blank" class="button">
+        <i class="fab fa-x-twitter"></i> syntetiQ
+      </a>
+      <a href="https://www.instagram.com/syntetiq_/" target="_blank" class="button">
+        <i class="fab fa-instagram"></i> syntetiQ
+      </a>
+      <a href="https://www.tiktok.com/@syntetiq__" target="_blank" class="button">
+        <i class="fab fa-tiktok"></i> syntetiQ
+      </a>
+      <a href="https://www.threads.net/@syntetiq_" target="_blank" class="button">
+        <i class="fab fa-threads"></i> syntetiQ
+      </a>
+      <a href="https://www.youtube.com/@syntetiQQ" target="_blank" class="button">
+        <i class="fab fa-youtube"></i> syntetiQ
+      </a>
+      <a href="https://se.pinterest.com/syntetiq/" target="_blank" class="button">
+        <i class="fab fa-pinterest"></i> syntetiQ
+      </a>
+      <!-- Add more if needed, e.g. the tmgx.cx one -->
+      <a href="https://tmgx.cx/" target="_blank" class="button">
+        <i class="fas fa-link"></i> tmgx.cx
+      </a>
+    </div>
+
+    <footer>© 2026</footer>
+  </div>
+</body>
+</html>
